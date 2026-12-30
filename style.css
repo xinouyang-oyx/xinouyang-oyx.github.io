@@ -258,3 +258,92 @@ summary:focus-visible {
     gap: 15px;
   }
 }
+
+
+/* Research and Database: more generous measure and typography. */
+.research-page, .database-page {
+  box-sizing: border-box;
+  width: calc(100% - 48px);
+  max-width: 990px;
+  margin: 48px auto 64px;
+  padding: 0 12px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+.research-page h2, .database-page h2 {
+  margin-top: 0;
+}
+.research-page h3, .database-page h3 {
+  margin-top: 1.35em;
+}
+.research-topics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 34px;
+  margin: 1.5em 0 1.9em;
+}
+.research-topics .research-topic {
+  border-top: 2px solid #660874;
+  padding-top: 10px;
+}
+.research-topics h3 {
+  color: #660874;
+  margin: 0 0 .5em;
+  font-size: 1.25em;
+  line-height: 1.35;
+}
+.research-topics .topic-question {
+  font-style: italic;
+  line-height: 1.5;
+  margin: .35em 0 .8em;
+}
+.research-topics .research-topic p:last-child {
+  margin-bottom: 0;
+}
+.database-page .dataset-list {
+  column-count: 2;
+  column-gap: 35px;
+  list-style-position: outside;
+  padding-left: 1.2em;
+}
+.database-page .dataset-list li {
+  break-inside: avoid;
+  margin-bottom: .55em;
+}
+.papers .paper-status {
+  color: #333;
+}
+@media (max-width: 768px) {
+  .research-page, .database-page {
+    width: calc(100% - 30px);
+    max-width: 100%;
+    margin: 32px auto 45px;
+    padding: 0;
+    font-size: 17px;
+  }
+  .research-topics {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .database-page .dataset-list {
+    column-count: 1;
+  }
+}
+
+.research-topics .identity-note {
+  font-size: .9em;
+  color: #595359;
+  line-height: 1.55;
+  margin-top: .8em;
+}
+
+/* CV and Personal share a page; an anchor keeps the personal section easy to find. */
+.cv-personal-page .personal-jump {
+  text-align: right;
+  font-size: 0.95em;
+  margin: 0 0 0.8em;
+}
+.cv-personal-page #personal {
+  scroll-margin-top: 20px;
+  margin-top: 2em;
+}

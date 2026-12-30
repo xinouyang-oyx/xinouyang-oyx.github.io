@@ -347,3 +347,19 @@ summary:focus-visible {
   scroll-margin-top: 20px;
   margin-top: 2em;
 }
+
+
+/* Papers: keep the original monochrome bibliography while retaining working links.
+   The site-wide Tsinghua-purple navigation and heading rules remain unchanged. */
+.papers .content a,
+.papers .content a:visited,
+.papers .content a:hover,
+.papers .content a:active,
+.papers .paper-summary summary,
+.papers .paper-status {
+  color: #000;
+}
+.papers .content a:focus-visible,
+.papers .content summary:focus-visible {
+  outline-color: #000;
+}

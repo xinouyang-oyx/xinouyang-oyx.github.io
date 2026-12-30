@@ -180,3 +180,81 @@ h3 {
     font-size: 1.1em;
   }
 }
+
+
+/* Research agenda on the original homepage; all existing site styles are retained. */
+.home-agenda {
+  box-sizing: border-box;
+  max-width: 986px;
+  margin: 55px auto 60px;
+  padding: 0 20px;
+}
+.home-agenda h2 {
+  margin-top: 0;
+}
+.agenda-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+}
+.agenda-item h3 {
+  margin-top: 0;
+}
+.agenda-item h3 a,
+.content a {
+  color: #660874;
+  text-underline-offset: 3px;
+}
+.agenda-item h3 a {
+  text-decoration: none;
+}
+.agenda-item h3 a:hover,
+.content a:hover {
+  text-decoration: underline;
+}
+.agenda-item p {
+  margin-top: 0.35em;
+  margin-bottom: 0;
+}
+.research-topic {
+  scroll-margin-top: 20px;
+}
+
+/* Native, collapsed summaries for published papers only. */
+.papers .corresponding-note {
+  margin: 0 0 0.75em;
+}
+.papers .paper-summary {
+  margin: 0.15em 0 0.4em 1.1em;
+}
+.papers .paper-summary summary {
+  width: fit-content;
+  cursor: pointer;
+  color: #660874;
+  font-size: 0.9em;
+}
+.papers .paper-summary p {
+  margin: 0.35em 0 0.7em;
+}
+.papers .publication-link {
+  text-decoration: none;
+}
+.papers .publication-link:hover {
+  text-decoration: underline;
+}
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #660874;
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .home-agenda {
+    margin: 40px auto;
+    padding: 0 15px;
+  }
+  .agenda-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
